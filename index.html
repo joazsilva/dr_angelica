@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dra. Angélica Costa - Consultório Odontológico em Jardim América, Açailândia - MA. Cirurgiã-dentista especializada em endodontia e harmonização facial. Agende sua consulta.">
+<meta name="keywords" content="dentista Açailândia, consultório odontológico Jardim América, Dra Angélica Costa, cirurgiã dentista MA, endodontia Açailândia, harmonização facial Açailândia">
+<title>Dra. Angélica Costa | Consultório Odontológico - Açailândia, MA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory: #FAF8F5;
+    --cream: #F2EDE6;
+    --blush: #D4B8A8;
+    --rose: #B5897A;
+    --terracotta: #9E6B5A;
+    --deep: #3A2820;
+    --text: #4A3530;
+    --muted: #8A7570;
+    --white: #FFFFFF;
+    --gold: #C9A96E;
+    --gold-light: #E8D5B0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100svh;
+    background: var(--deep);
+    position: relative;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1400&q=80') center/cover no-repeat;
+    opacity: 0.18;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 180px;
+    background: linear-gradient(to top, var(--ivory), transparent);
+    z-index: 2;
+  }
+
+  nav {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+  }
+
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--gold-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .nav-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(201,169,110,0.15);
+    border: 1px solid rgba(201,169,110,0.3);
+    border-radius: 2rem;
+    padding: 0.4rem 1rem;
+    color: var(--gold-light);
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem 2rem 5rem;
+    max-width: 680px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-tag::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 9vw, 5rem);
+    font-weight: 300;
+    line-height: 1.05;
+    color: var(--white);
+    margin-bottom: 0.4rem;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-specialty {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--blush);
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-location {
+    font-size: 0.82rem;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+  }
+
+  .hero-stars {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .stars { color: var(--gold); font-size: 1rem; letter-spacing: 0.05em; }
+
+  .hero-stars span { font-size: 0.85rem; color: var(--blush); }
+
+  .hero-ctas {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    width: 100%;
+  }
+
+  .btn-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background: var(--terracotta);
+    color: var(--white);
+    text-decoration: none;
+    padding: 1rem 1.8rem;
+    border-radius: 0.3rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    transition: background 0.2s;
+  }
+
+  .btn-primary:hover { background: var(--rose); }
+
+  .btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background: transparent;
+    color: var(--gold-light);
+    text-decoration: none;
+    padding: 1rem 1.8rem;
+    border-radius: 0.3rem;
+    border: 1px solid rgba(201,169,110,0.4);
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .btn-secondary:hover {
+    background: rgba(201,169,110,0.08);
+    border-color: rgba(201,169,110,0.7);
+  }
+
+  /* SECTIONS */
+  section { padding: 4rem 2rem; }
+
+  .section-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 1.5rem;
+    height: 1px;
+    background: var(--terracotta);
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--deep);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--terracotta); }
+
+  .section-body {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 600px;
+  }
+
+  .divider {
+    width: 3rem;
+    height: 1px;
+    background: var(--blush);
+    margin: 2rem 0;
+  }
+
+  /* SOBRE */
+  .sobre {
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .sobre::before {
+    content: 'AC';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18rem;
+    font-weight: 300;
+    color: var(--cream);
+    position: absolute;
+    right: -3rem;
+    top: -4rem;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .sobre-inner { position: relative; z-index: 1; max-width: 680px; }
+
+  .pilares {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .pilar {
+    background: var(--cream);
+    border-radius: 0.5rem;
+    padding: 1.2rem;
+    border-left: 3px solid var(--terracotta);
+  }
+
+  .pilar-icon { font-size: 1.4rem; margin-bottom: 0.4rem; }
+
+  .pilar-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--deep);
+    margin-bottom: 0.2rem;
+  }
+
+  .pilar-text { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+
+  /* SERVIÇOS */
+  .servicos { background: var(--ivory); }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .card {
+    border-radius: 0.6rem;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(58,40,32,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(58,40,32,0.1);
+  }
+
+  .card-img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card-body { padding: 1rem; }
+
+  .card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--deep);
+    margin-bottom: 0.3rem;
+  }
+
+  .card-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+  .card-wide { grid-column: 1 / -1; }
+
+  /* ATENDIMENTO */
+  .atendimento { background: var(--deep); color: var(--ivory); }
+
+  .atendimento .section-label { color: var(--gold); }
+  .atendimento .section-label::before { background: var(--gold); }
+  .atendimento .section-title { color: var(--ivory); }
+  .atendimento .section-title em { color: var(--gold-light); }
+
+  .atend-list {
+    list-style: none;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .atend-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.92rem;
+    color: var(--blush);
+    padding: 0.9rem 1rem;
+    background: rgba(255,255,255,0.05);
+    border-radius: 0.4rem;
+    border-left: 2px solid var(--gold);
+  }
+
+  .atend-list li span:first-child { font-size: 1.1rem; }
+
+  /* LOCALIZAÇÃO */
+  .localizacao { background: var(--cream); }
+
+  .mapa-embed {
+    margin-top: 1.5rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    border: 1px solid var(--blush);
+    height: 280px;
+  }
+
+  .mapa-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .endereco-card {
+    margin-top: 1.2rem;
+    background: var(--white);
+    border-radius: 0.5rem;
+    padding: 1.2rem;
+    display: flex;
+    gap: 0.8rem;
+    align-items: flex-start;
+  }
+
+  .endereco-icon { font-size: 1.3rem; margin-top: 0.1rem; }
+
+  .endereco-title {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.3rem;
+  }
+
+  .endereco-text {
+    font-size: 0.92rem;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* CONTATO */
+  .contato { background: var(--white); }
+
+  .contato-cards {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .contato-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--ivory);
+    border-radius: 0.5rem;
+    padding: 1.1rem 1.2rem;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid var(--cream);
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .contato-card:hover {
+    border-color: var(--blush);
+    background: var(--cream);
+  }
+
+  .contato-card-icon {
+    font-size: 1.5rem;
+    width: 2.8rem;
+    height: 2.8rem;
+    background: var(--cream);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .contato-card-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-bottom: 0.2rem;
+  }
+
+  .contato-card-value {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--deep);
+  }
+
+  .horario-card {
+    background: var(--terracotta);
+    border-radius: 0.5rem;
+    padding: 1.2rem;
+    margin-top: 1rem;
+    color: var(--white);
+  }
+
+  .horario-title {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .horario-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.88rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+  }
+
+  .horario-row:last-child { border-bottom: none; }
+  .horario-row span:last-child { font-weight: 500; }
+
+  .aviso-fecha {
+    font-size: 0.78rem;
+    background: rgba(0,0,0,0.15);
+    border-radius: 0.3rem;
+    padding: 0.4rem 0.6rem;
+    margin-top: 0.6rem;
+    color: rgba(255,255,255,0.85);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  /* PROVA SOCIAL */
+  .prova { background: var(--cream); text-align: center; }
+
+  .prova-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+
+  .prova-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    color: var(--deep);
+    line-height: 1;
+  }
+
+  .prova-stars { color: var(--gold); font-size: 1.4rem; margin: 0.3rem 0; }
+
+  .prova-count { font-size: 0.82rem; color: var(--muted); letter-spacing: 0.06em; }
+
+  .prova-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--text);
+    line-height: 1.5;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .google-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 1.5rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* RODAPÉ */
+  footer {
+    background: var(--deep);
+    color: var(--blush);
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.05em;
+  }
+
+  .footer-info {
+    font-size: 0.82rem;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+
+  .footer-info a { color: var(--blush); text-decoration: none; }
+
+  .footer-divider {
+    width: 2rem;
+    height: 1px;
+    background: rgba(201,169,110,0.3);
+    margin: 1.2rem auto;
+  }
+
+  .footer-copy {
+    font-size: 0.7rem;
+    color: rgba(138,117,112,0.5);
+    letter-spacing: 0.05em;
+  }
+
+  /* FLOAT WHATSAPP */
+  .float-cta {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 999;
+    background: #25D366;
+    color: var(--white);
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .float-cta:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(37,211,102,0.5);
+  }
+
+  /* RESPONSIVE */
+  @media (min-width: 600px) {
+    .hero-ctas { flex-direction: row; }
+    .btn-primary, .btn-secondary { flex: 1; }
+    .cards-grid { grid-template-columns: repeat(3, 1fr); }
+    .card-wide { grid-column: auto; }
+  }
+
+  @media (min-width: 900px) {
+    .hero-content { padding: 4rem 3rem 6rem; }
+    section { padding: 5rem 3rem; }
+    nav { padding: 1.8rem 3rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+    <div class="nav-brand">Dra. Angélica Costa</div>
+    <div class="nav-badge">
+      <span style="color:var(--gold)">★</span>
+      <span>5,0 · 21 avaliações</span>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <p class="hero-tag">Consultório Odontológico</p>
+    <h1 class="hero-name">Dra.<br><em>Angélica Costa</em></h1>
+    <p class="hero-specialty">Cirurgiã-Dentista · Endodontia Especializada</p>
+    <p class="hero-location">📍 Jardim América · Açailândia, MA</p>
+    <div class="hero-stars">
+      <span class="stars">★★★★★</span>
+      <span>5,0 · 21 avaliações no Google</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="tel:+559991001979" class="btn-primary">
+        📞 Ligar agora
+      </a>
+      <a href="https://maps.google.com/?q=Av+Tocantins+16+Jardim+America+Acailandia+MA" target="_blank" rel="noopener" class="btn-secondary">
+        🗺️ Ver rota
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre">
+  <div class="sobre-inner">
+    <p class="section-label">Sobre</p>
+    <h2 class="section-title">Cuidado com <em>excelência</em></h2>
+    <div class="divider"></div>
+    <p class="section-body">
+      No Consultório Odontológico da Dra. Angélica Costa, em Açailândia, você encontra atendimento especializado com foco em saúde bucal, estética e bem-estar. Com avaliação máxima no Google, a clínica oferece tratamentos modernos em ambiente acolhedor e humanizado — porque cada sorriso merece atenção personalizada.
+    </p>
+    <div class="pilares">
+      <div class="pilar">
+        <div class="pilar-icon">🦷</div>
+        <div class="pilar-title">Endodontia</div>
+        <div class="pilar-text">Tratamento de canal com precisão e conforto.</div>
+      </div>
+      <div class="pilar">
+        <div class="pilar-icon">✨</div>
+        <div class="pilar-title">Estética</div>
+        <div class="pilar-text">Harmonização e embelezamento do sorriso.</div>
+      </div>
+      <div class="pilar">
+        <div class="pilar-icon">🩺</div>
+        <div class="pilar-title">Cirurgia</div>
+        <div class="pilar-text">Procedimentos cirúrgicos com segurança.</div>
+      </div>
+      <div class="pilar">
+        <div class="pilar-icon">💆</div>
+        <div class="pilar-title">Acolhimento</div>
+        <div class="pilar-text">Atendimento humanizado e personalizado.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos">
+  <p class="section-label">Serviços</p>
+  <h2 class="section-title">Nossos <em>Tratamentos</em></h2>
+  <div class="divider"></div>
+  <div class="cards-grid">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=80" alt="Endodontia" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Endodontia</div>
+        <p class="card-text">Tratamento de canal com tecnologia de ponta e anestesia eficiente.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Clareamento" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Clareamento</div>
+        <p class="card-text">Clareamento dental para um sorriso mais branco e luminoso.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80" alt="Harmonização Facial" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Harmonização Facial</div>
+        <p class="card-text">Procedimentos estéticos faciais com resultados naturais.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80" alt="Cirurgia Oral" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Cirurgia Oral</div>
+        <p class="card-text">Cirurgias minimamente invasivas com segurança e conforto.</p>
+      </div>
+    </div>
+    <div class="card card-wide">
+      <img class="card-img" src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=80" alt="Consulta" loading="lazy" style="aspect-ratio:16/6;">
+      <div class="card-body">
+        <div class="card-title">Consulta & Prevenção</div>
+        <p class="card-text">Avaliação completa, limpeza profissional e acompanhamento preventivo para toda a família.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="atendimento">
+  <p class="section-label">Atendimento</p>
+  <h2 class="section-title">Como <em>funciona</em></h2>
+  <ul class="atend-list">
+    <li><span>🏥</span><span>Consultas presenciais no consultório</span></li>
+    <li><span>📱</span><span>Agendamento via WhatsApp</span></li>
+    <li><span>📍</span><span>Localizado na Av. Tocantins, Jardim América</span></li>
+    <li><span>♿</span><span>Acessibilidade para pessoas com mobilidade reduzida</span></li>
+  </ul>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="localizacao">
+  <p class="section-label">Localização</p>
+  <h2 class="section-title">Onde <em>nos encontrar</em></h2>
+  <div class="endereco-card">
+    <div class="endereco-icon">📍</div>
+    <div>
+      <div class="endereco-title">Endereço</div>
+      <div class="endereco-text">
+        Av. Tocantins, 16<br>
+        Jardim América · Açailândia – MA<br>
+        CEP 65930-000
+      </div>
+    </div>
+  </div>
+  <div class="mapa-embed">
+    <iframe
+      title="Mapa - Dra. Angélica Costa"
+      src="https://maps.google.com/maps?q=Av+Tocantins+16+Jardim+America+Acailandia+MA+65930-000&output=embed"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato">
+  <p class="section-label">Contato</p>
+  <h2 class="section-title">Fale <em>conosco</em></h2>
+  <div class="contato-cards">
+    <a href="tel:+559991001979" class="contato-card">
+      <div class="contato-card-icon">📞</div>
+      <div>
+        <div class="contato-card-label">Telefone</div>
+        <div class="contato-card-value">(99) 99100-1979</div>
+      </div>
+    </a>
+    <a href="https://wa.me/559991001979" target="_blank" rel="noopener" class="contato-card">
+      <div class="contato-card-icon">💬</div>
+      <div>
+        <div class="contato-card-label">WhatsApp</div>
+        <div class="contato-card-value">Enviar mensagem</div>
+      </div>
+    </a>
+    <a href="https://www.instagram.com" target="_blank" rel="noopener" class="contato-card">
+      <div class="contato-card-icon">📸</div>
+      <div>
+        <div class="contato-card-label">Instagram</div>
+        <div class="contato-card-value">Seguir no Instagram</div>
+      </div>
+    </a>
+  </div>
+  <div class="horario-card">
+    <div class="horario-title">🕐 Horário de Funcionamento</div>
+    <div class="horario-row"><span>Segunda a Sábado</span><span>08:30 – 18:00</span></div>
+    <div class="horario-row"><span>Domingo</span><span>Fechado</span></div>
+    <div class="aviso-fecha">⚠️ Fecha em breve · Abre terça às 08:30</div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="prova">
+  <p class="section-label" style="justify-content:center;">Avaliações</p>
+  <div class="prova-score">
+    <div class="prova-number">5,0</div>
+    <div class="prova-stars">★★★★★</div>
+    <div class="prova-count">Baseado em 21 avaliações no Google</div>
+  </div>
+  <p class="prova-quote">
+    "Uma clínica de confiança, com atendimento humanizado e profissionalismo que faz a diferença no cuidado com seu sorriso."
+  </p>
+  <div class="google-badge">
+    ⭐ Avaliação verificada no Google Meu Negócio
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="footer-name">Dra. Angélica Costa</div>
+  <div class="footer-divider"></div>
+  <div class="footer-info">
+    Consultório Odontológico · Cirurgiã-Dentista<br>
+    Av. Tocantins, 16 · Jardim América · Açailândia – MA · CEP 65930-000<br>
+    <a href="tel:+559991001979">(99) 99100-1979</a>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-copy">© 2026 Dra. Angélica Costa. Todos os direitos reservados.</div>
+</footer>
+
+<!-- FLOAT WHATSAPP -->
+<a href="https://wa.me/559991001979" target="_blank" rel="noopener" class="float-cta" title="WhatsApp">
+  💬
+</a>
+
+</body>
+</html>
